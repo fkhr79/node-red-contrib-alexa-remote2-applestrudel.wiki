@@ -7,7 +7,7 @@ Use this guide if you need help with **node-red-contrib-alexa-remote2-applestrud
 | What do you need? | Where to go |
 | --- | --- |
 | Install the nodes or connect an account | [Installation](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel#installation) · [Setup](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel#setup) |
-| Set Do Not Disturb on different Echos with one node | [How To](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/How-To) |
+| Browse step-by-step guides and examples | [How To](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/How-To) |
 | Check a common symptom | [Troubleshooting](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel#troubleshooting) |
 | Find the versions to include in a ticket | [Versions and logs](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Versions-and-Logs) |
 | Check the installed Alexa libraries | [Library versions](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Versions-and-Logs#library-versions) |
