@@ -1,4 +1,4 @@
-[Support overview](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Welcome-to-Applestrudels-Wiki) · [Find versions](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Versions-and-Logs) · [Logging settings](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Logging-Settings)
+[Support overview](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki) · [Find versions](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Versions-and-Logs) · [Logging settings](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Logging-Settings)
 
 **Node-RED normally writes to the console.** There is no single log file location for every installation. A terminal, service manager, container or app can collect this output. The editor’s Debug sidebar shows only some runtime messages.[1][2]
 

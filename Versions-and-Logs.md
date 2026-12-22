@@ -1,4 +1,4 @@
-[Support overview](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Welcome-to-Applestrudels-Wiki) · [Logs by installation](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Node-RED-Logs) · [Logging settings](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Logging-Settings)
+[Support overview](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki) · [Logs by installation](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Node-RED-Logs) · [Logging settings](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Logging-Settings)
 
 **For a bug report, start with Applestrudel, Node-RED and Node.js.** Use the installation that runs the affected flow. If you cannot find a version, write `unknown` and continue.
 

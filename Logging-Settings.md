@@ -1,4 +1,4 @@
-[Support overview](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Welcome-to-Applestrudels-Wiki) · [Logs by installation](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Node-RED-Logs) · [Find versions](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Versions-and-Logs)
+[Support overview](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki) · [Logs by installation](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Node-RED-Logs) · [Find versions](https://github.com/fkhr79/node-red-contrib-alexa-remote2-applestrudel/wiki/Versions-and-Logs)
 
 **Start with the existing log.** The standard Node-RED console level is `info`. It already includes warnings and errors. You do not need to add a Debug node or enable `debug` for an ordinary bug report.[1][2]
 
